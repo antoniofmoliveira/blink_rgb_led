@@ -12,9 +12,9 @@ Choose the color of LED.
 ## TinyGo Toolkit
 
 * Connect board (arduino uno smd)
-* View > Command Palette > TinyGo: Initilize TinyGo Project
+* View > Command Palette > TinyGo: Initialize TinyGo Project
 * View > Command Palette > TinyGo: Configure Intellisense
-* Project > Target (arduino)
+* Project > Target (arduino uno)
 * Project > Port (/dev/ttyUSB0)
 * Project > Flash
 * Project > Serial Monitor
